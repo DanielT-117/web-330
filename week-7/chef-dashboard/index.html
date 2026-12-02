@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--
+    Pragmatic JavaScript
+    Chapter 3
+    Programming Assignment
+
+    Author: Daniel Topete
+    Date: 12/01/2026
+    Filename: index.html
+  -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chef Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <h1>Chef Dashboard</h1>
+      <p>Meet the head chefs of our restaurant group</p>
+    </header>
+
+    <div id="error" hidden></div>
+
+    <main class="dashboard">
+      <!-- Each section starts in a "loading" state until its promise settles -->
+      <section id="chef1" class="chef-container loading">
+        <p>Retrieving chef data...</p>
+      </section>
+      <section id="chef2" class="chef-container loading">
+        <p>Retrieving chef data...</p>
+      </section>
+      <section id="chef3" class="chef-container loading">
+        <p>Retrieving chef data...</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

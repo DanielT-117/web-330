@@ -1,0 +1,109 @@
+/*
+  Pragmatic JavaScript
+  Chapter 3
+  Programming Assignment
+
+  Author: Daniel
+  Date: 12/01/2026
+  Filename: styles.css
+*/
+
+/* Color palette
+   #333333 - dark charcoal (header background, text)
+   #48e5c2 - teal accent (borders, highlights)
+   #fcfaf9 - off-white (page background, header text)
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Verdana, Geneva, sans-serif;
+  background-color: #fcfaf9;
+  color: #333333;
+}
+
+/* ---------- Header ---------- */
+.dashboard-header {
+  background-color: #333333;
+  color: #fcfaf9;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 6px solid #48e5c2;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  letter-spacing: 1px;
+}
+
+.dashboard-header p {
+  margin: 0.5rem 0 0;
+  color: #48e5c2;
+}
+
+/* ---------- Dashboard layout: three cards side by side ---------- */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* ---------- Chef cards ---------- */
+.chef-container {
+  background-color: #ffffff;
+  border-top: 6px solid #48e5c2;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(51, 51, 51, 0.12);
+  padding: 1.5rem;
+  min-height: 240px;
+}
+
+.chef-container h2 {
+  margin: 0 0 1rem;
+  color: #333333;
+}
+
+.chef-details {
+  margin: 0;
+}
+
+.chef-details dt {
+  margin-top: 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(51, 51, 51, 0.7); /* #333333 at 70% */
+}
+
+.chef-details dd {
+  margin: 0.25rem 0 0;
+  font-size: 1.05rem;
+}
+
+/* Loading state while the promise is pending */
+.chef-container.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(51, 51, 51, 0.7); /* #333333 at 70% */
+  font-style: italic;
+}
+
+/* Error state when the promise is rejected */
+.chef-container.failed {
+  border-top-color: #c0392b;
+  background-color: #fdf0ef;
+}
+
+.error-message {
+  color: #c0392b;
+  font-weight: 600;
+}
