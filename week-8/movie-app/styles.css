@@ -1,0 +1,177 @@
+/*
+  Pragmatic JavaScript
+  Chapter 4
+  Programming Assignment
+
+  Author: Daniel
+  Date: 12/10/2026
+  Filename: styles.css
+*/
+
+/* Color palette
+   #780000 - dark red    (button hover, movie title)
+   #C1121F - red         (button, accents, error text)
+   #FDF0D5 - cream       (page background, light text)
+   #003049 - navy        (header, main text)
+   #669BBC - light blue  (borders, highlights)
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Verdana, Geneva, sans-serif;
+  background-color: #fdf0d5;
+  color: #003049;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background-color: #003049;
+  color: #fdf0d5;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 6px solid #c1121f;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  letter-spacing: 1px;
+}
+
+.site-header p {
+  margin: 0.5rem 0 0;
+  color: #669bbc;
+}
+
+/* ---------- Main card ---------- */
+.form-container {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 1.75rem;
+  background-color: #ffffff;
+  border-top: 6px solid #669bbc;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 48, 73, 0.12);
+}
+
+/* ---------- Search form ---------- */
+#movie-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.search-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+#title-input {
+  flex: 1;
+  padding: 0.7rem 0.9rem;
+  font-size: 1rem;
+  color: #003049;
+  border: 2px solid #669bbc;
+  border-radius: 8px;
+}
+
+#title-input:focus {
+  outline: none;
+  border-color: #003049;
+  box-shadow: 0 0 0 3px rgba(102, 155, 188, 0.4);
+}
+
+#movie-form button {
+  padding: 0.7rem 1.4rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fdf0d5;
+  background-color: #c1121f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#movie-form button:hover,
+#movie-form button:focus-visible {
+  background-color: #780000;
+}
+
+#movie-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.hint {
+  margin: 0.6rem 0 0;
+  font-size: 0.85rem;
+  color: rgba(0, 48, 73, 0.75);
+}
+
+/* ---------- Loading message ---------- */
+.loading {
+  margin: 1.5rem 0 0;
+  font-style: italic;
+  color: rgba(0, 48, 73, 0.75);
+}
+
+/* ---------- Movie information ---------- */
+#movie-info {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background-color: #fdf0d5;
+  border-left: 6px solid #669bbc;
+  border-radius: 8px;
+}
+
+#movie-title {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+  color: #780000;
+}
+
+#movie-info p {
+  margin: 0.75rem 0 0;
+  line-height: 1.5;
+}
+
+#movie-info .label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #003049;
+  opacity: 0.75;
+}
+
+/* ---------- Error message ---------- */
+#error-message {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  color: #c1121f;
+  background-color: #fdf0d5;
+  border-left: 6px solid #c1121f;
+  border-radius: 8px;
+}
+
+/* Make the hidden attribute win over the display rules above */
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 480px) {
+  .form-container {
+    margin: 1rem;
+  }
+
+  .search-row {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--
+      Pragmatic JavaScript
+      Chapter 4
+      Programming Assignment
+
+      Author: Daniel
+      Date: 12/10/2026
+      Filename: index.html
+    -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movie Finder</title>
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Movie Finder</h1>
+      <p>Search for a movie to see its director, release year and synopsis</p>
+    </header>
+
+    <main class="form-container">
+      <form id="movie-form">
+        <label for="title-input">Movie title</label>
+        <div class="search-row">
+          <input type="text" id="title-input" placeholder="Enter movie title" />
+          <button type="submit">Search</button>
+        </div>
+        <!-- Filled in by script.js with the titles from the movies array -->
+        <p id="movie-hint" class="hint"></p>
+      </form>
+
+      <!-- Shown while fetchMovie is waiting on its simulated network delay -->
+      <p id="loading-message" class="loading" hidden></p>
+
+      <!-- Hidden until a movie is found -->
+      <section id="movie-info" hidden>
+        <h2 id="movie-title"></h2>
+        <p>
+          <span class="label">Director</span> <span id="movie-director"></span>
+        </p>
+        <p>
+          <span class="label">Release Year</span> <span id="movie-year"></span>
+        </p>
+        <p>
+          <span class="label">Synopsis</span> <span id="movie-synopsis"></span>
+        </p>
+      </section>
+
+      <p id="error-message" hidden></p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
